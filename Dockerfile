@@ -8,7 +8,7 @@
 # Construit tel quel sur le serveur ARM64 comme sur un poste x86 : aucune
 # étape ne dépend de l'architecture.
 
-ARG NODE_IMAGE=node:24-alpine
+ARG NODE_IMAGE=node:24-trixie-slim
 
 # --------------------------------------------------------------------------- #
 #  Construction                                                               #
